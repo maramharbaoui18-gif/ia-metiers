@@ -1,0 +1,194 @@
+
+/* ===== 1. STYLE GENERAL ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* ===== 2. HEADER ===== */
+
+header {
+    height: 300px;
+    position: relative;
+}
+
+header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texte {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 3px #3988D6;
+}
+
+header p {
+    color: white;
+}
+
+
+/* ===== 3. NAVIGATION ===== */
+
+nav {
+    background-color: #1d2b44;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #3988D6;
+}
+
+
+/* ===== 4. SECTION ET ARTICLE ===== */
+
+section {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+article {
+    flex: 3;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+article h2 {
+    color: #1d2b44;
+    margin-bottom: 15px;
+}
+
+article p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+article p:first-of-type::first-letter {
+    font-size: 2em;
+    color: #3988D6;
+}
+
+
+/* ===== 5. ASIDE ===== */
+
+.aside-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+aside {
+    background-color: #dfeaf7;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+aside h3 {
+    color: #1d2b44;
+    margin-bottom: 10px;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+
+/* ===== 6. FOOTER ===== */
+
+footer {
+    background-color: #1d2b44;
+    color: white;
+    padding: 30px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-container div {
+    flex: 1 1 200px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    color: #9cc3f0;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #456;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+
+/* ===== 7. RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    section {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+}
